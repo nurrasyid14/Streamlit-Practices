@@ -1,0 +1,51 @@
+transaction_id,date,store_id,product_id,product_category,quantity,unit_price,total_price,payment_method,customer_region
+T0001,2025-01-01,S01,P101,Electronics,1,399.99,399.99,Credit Card,North
+T0002,2025-01-01,S02,P204,Clothing,3,29.99,89.97,Debit Card,South
+T0003,2025-01-02,S03,P305,Home,2,59.50,119.00,Cash,West
+T0004,2025-01-02,S01,P102,Electronics,1,799.00,799.00,E-Wallet,East
+T0005,2025-01-02,S02,P207,Clothing,5,19.99,99.95,Credit Card,South
+T0006,2025-01-03,S03,P310,Home,1,129.00,129.00,Debit Card,North
+T0007,2025-01-03,S01,P103,Electronics,2,249.00,498.00,Credit Card,West
+T0008,2025-01-03,S01,P104,Electronics,1,149.99,149.99,Cash,East
+T0009,2025-01-04,S02,P209,Clothing,4,24.99,99.96,E-Wallet,South
+T0010,2025-01-04,S03,P320,Home,3,45.00,135.00,Debit Card,North
+T0011,2025-01-05,S01,P105,Electronics,1,999.00,999.00,Credit Card,North
+T0012,2025-01-05,S02,P210,Clothing,2,39.99,79.98,E-Wallet,East
+T0013,2025-01-06,S03,P330,Home,3,34.99,104.97,Cash,West
+T0014,2025-01-06,S01,P107,Electronics,1,549.00,549.00,Credit Card,North
+T0015,2025-01-06,S02,P211,Clothing,6,14.99,89.94,Debit Card,South
+T0016,2025-01-07,S03,P331,Home,1,89.99,89.99,E-Wallet,West
+T0017,2025-01-07,S01,P108,Electronics,2,299.00,598.00,Cash,East
+T0018,2025-01-07,S01,P109,Electronics,1,119.99,119.99,E-Wallet,East
+T0019,2025-01-08,S02,P213,Clothing,4,22.50,90.00,Credit Card,South
+T0020,2025-01-08,S03,P340,Home,2,75.00,150.00,Cash,North
+T0021,2025-01-09,S01,P110,Electronics,1,1299.00,1299.00,Debit Card,West
+T0022,2025-01-09,S02,P214,Clothing,3,35.00,105.00,E-Wallet,South
+T0023,2025-01-09,S03,P341,Home,2,49.99,99.98,Credit Card,North
+T0024,2025-01-10,S01,P112,Electronics,1,649.00,649.00,Credit Card,West
+T0025,2025-01-10,S02,P215,Clothing,5,18.99,94.95,Cash,South
+T0026,2025-01-10,S03,P350,Home,4,27.50,110.00,Debit Card,East
+T0027,2025-01-11,S01,P113,Electronics,1,349.00,349.00,E-Wallet,North
+T0028,2025-01-11,S02,P216,Clothing,3,42.00,126.00,Credit Card,South
+T0029,2025-01-11,S03,P351,Home,2,55.00,110.00,Debit Card,West
+T0030,2025-01-12,S01,P114,Electronics,2,499.00,998.00,Cash,East
+T0031,2025-01-12,S02,P217,Clothing,2,29.99,59.98,E-Wallet,South
+T0032,2025-01-12,S03,P352,Home,1,109.00,109.00,Credit Card,North
+T0033,2025-01-13,S01,P115,Electronics,1,899.00,899.00,Debit Card,West
+T0034,2025-01-13,S02,P218,Clothing,7,12.99,90.93,Cash,South
+T0035,2025-01-13,S03,P360,Home,3,39.00,117.00,E-Wallet,North
+T0036,2025-01-14,S01,P116,Electronics,1,749.00,749.00,Credit Card,East
+T0037,2025-01-14,S02,P219,Clothing,4,19.99,79.96,Debit Card,South
+T0038,2025-01-14,S03,P361,Home,2,69.00,138.00,Cash,West
+T0039,2025-01-15,S01,P117,Electronics,2,439.00,878.00,E-Wallet,North
+T0040,2025-01-15,S02,P220,Clothing,6,17.99,107.94,Credit Card,South
+T0041,2025-01-15,S03,P370,Home,3,33.99,101.97,Cash,East
+T0042,2025-01-16,S01,P118,Electronics,1,129.00,129.00,Debit Card,West
+T0043,2025-01-16,S02,P221,Clothing,5,25.00,125.00,E-Wallet,East
+T0044,2025-01-16,S03,P371,Home,2,62.00,124.00,Debit Card,North
+T0045,2025-01-17,S01,P119,Electronics,1,999.00,999.00,Credit Card,East
+T0046,2025-01-17,S02,P222,Clothing,4,21.99,87.96,Cash,South
+T0047,2025-01-17,S03,P380,Home,3,44.00,132.00,E-Wallet,North
+T0048,2025-01-18,S01,P120,Electronics,2,229.00,458.00,Credit Card,West
+T0049,2025-01-18,S02,P223,Clothing,3,30.00,90.00,Debit Card,South
+T0050,2025-01-18,S03,P381,Home,2,79.00,158.00,Cash,East
